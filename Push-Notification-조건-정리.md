@@ -15,4 +15,4 @@
 <img width="397" alt="스크린샷 2022-08-11 오전 11 46 15" src="https://user-images.githubusercontent.com/51700274/184056563-81d42488-e316-4d74-9ed4-eb00089bda71.png">
 
 
-`클라이언트에서 알림을 줘야하는 todo id 와 함께 notification 이벤트 요청을 보내면 해당 id로 todo에 대한 정보를 찾아 응답에 넣어 보내주면 됩니다 :)`
+**클라이언트에서 알림을 줘야하는 todo id 와 함께 notification 이벤트 요청을 보내면 해당 id로 todo에 대한 정보를 찾아 응답에 넣어 보내주면 됩니다 :)**
