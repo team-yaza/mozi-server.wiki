@@ -2,12 +2,13 @@
 
 <img width="590" alt="스크린샷 2022-08-13 오후 5 12 24" src="https://user-images.githubusercontent.com/51700274/184475283-4afcb87b-8dbc-4951-9a50-9a9e826fa166.png">
 
-이 부분을 구현하기 위해서는 좌표를 입력으로 받으면 해당 좌표의 주소를 한글로 가져오기 위한 함수가 필요한데 naver cloud 에서는 이걸 api로 제공하고 있습니다.
-[naver reverse geocoding api docs](https://api.ncloud-docs.com/docs/ai-naver-mapsreversegeocoding)
-하지만 이 API는 클라이언트(웹 브라우저)에서는 사용하지 못합니다. (Naver에서 막아놓음, 무조건 서버에서 보내는 요청만 답해줌..)
+이 부분을 구현하기 위해서는 좌표를 입력으로 받으면 해당 좌표의 주소를 한글로 가져오기 위한 함수가 필요한데 naver cloud 에서는 이걸 api로 제공하고 있습니다.  
+[naver reverse geocoding api docs](https://api.ncloud-docs.com/docs/ai-naver-mapsreversegeocoding). 
+하지만 이 API는 클라이언트(웹 브라우저)에서는 사용하지 못합니다. (Naver에서 막아놓음, 무조건 서버에서 보내는 요청만 답해줌..). 
 
 
 다음과 같이 axios를 사용하여 쿼리에 좌표를 넣어주고, 헤더에 클라이언트 아이디와 시크릿 아이디를 넣어 요청을 보내주면
+
 <img width="738" alt="스크린샷 2022-08-13 오후 5 14 09" src="https://user-images.githubusercontent.com/51700274/184475337-e810d119-0d76-4a1e-b0ff-0ea179eb0400.png">
 
 응답이 오게 됩니다.
